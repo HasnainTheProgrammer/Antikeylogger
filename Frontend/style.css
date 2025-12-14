@@ -1,0 +1,7 @@
+body{font-family:Segoe UI,Arial; background:#071122; color:#e6eef6; padding:20px;}
+.wrap{max-width:1100px;margin:0 auto;}
+h1{color:#7dd3fc;}
+.controls button{margin-right:8px;padding:8px 12px;border-radius:6px;border:none;cursor:pointer;background:#16a34a;color:#fff;}
+table{width:100%;border-collapse:collapse;margin-top:10px;background:#0b1a25;}
+th,td{padding:8px;border-bottom:1px solid #17323f;text-align:left;}
+button.kill{background:#ef4444;padding:6px 8px;border-radius:4px;color:#fff;border:none;cursor:pointer;}
